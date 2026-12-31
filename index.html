@@ -5,23 +5,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Piash Naha | Junior MERN Stack Web Developer</title>
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden">
 
-  <!-- ==================== 1. NAVBAR ==================== -->
+  <!-- NAVBAR -->
   <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
     <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <!-- Brand / Name -->
+
       <a href="#home" class="text-xl sm:text-2xl font-bold tracking-tight text-amber-400">
         &lt;PiashNaha /&gt;
       </a>
 
-      <!-- Desktop Menu -->
       <ul class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
         <li><a href="#home" class="hover:text-amber-400 transition">Home</a></li>
         <li><a href="#about" class="hover:text-amber-400 transition">About</a></li>
@@ -31,50 +28,61 @@
         <li><a href="#contact" class="hover:text-amber-400 transition">Contact</a></li>
       </ul>
 
-      <!-- Mobile Hamburger Button -->
-      <button id="menu-btn" aria-label="Toggle Menu"
-        class="md:hidden p-2 rounded-lg text-slate-300 hover:text-amber-400 hover:bg-slate-900 focus:outline-none">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-      </button>
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" type="button" aria-label="Switch to light mode"
+          class="p-2 rounded-lg text-slate-300 hover:text-amber-400 transition">
+          <span id="theme-icon">☀️</span>
+        </button>
+
+        <button id="menu-btn" aria-label="Toggle Menu"
+          class="md:hidden p-2 rounded-lg text-slate-300 hover:text-amber-400">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
     </nav>
 
-    <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-6 py-4 space-y-3">
-      <a href="#home" class="block text-slate-300 hover:text-amber-400">Home</a>
-      <a href="#about" class="block text-slate-300 hover:text-amber-400">About</a>
-      <a href="#skills" class="block text-slate-300 hover:text-amber-400">Skills</a>
-      <a href="#projects" class="block text-slate-300 hover:text-amber-400">Projects</a>
-      <a href="#education" class="block text-slate-300 hover:text-amber-400">Education</a>
-      <a href="#contact" class="block text-slate-300 hover:text-amber-400">Contact</a>
+      <a href="#home" class="block text-slate-300">Home</a>
+      <a href="#about" class="block text-slate-300">About</a>
+      <a href="#skills" class="block text-slate-300">Skills</a>
+      <a href="#projects" class="block text-slate-300">Projects</a>
+      <a href="#education" class="block text-slate-300">Education</a>
+      <a href="#contact" class="block text-slate-300">Contact</a>
     </div>
   </header>
 
-  <!-- ==================== 2. HERO SECTION ==================== -->
+  <!-- HERO -->
   <section id="home" class="min-h-[88vh] flex items-center py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-6xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-      <!-- Intro Text -->
+
       <div class="text-center md:text-left space-y-6">
         <span
           class="inline-block px-3 py-1 text-xs font-semibold tracking-wider uppercase bg-amber-400/10 text-amber-400 rounded-full border border-amber-400/30">
           Welcome to my portfolio
         </span>
+
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
           Hi, I'm <span class="text-amber-400">Piash Naha</span>
         </h1>
+
         <h2 class="text-xl sm:text-2xl font-semibold text-slate-300">
           Junior MERN Stack Web Developer
         </h2>
+
         <p class="text-slate-400 max-w-xl mx-auto md:mx-0 leading-relaxed">
-          Computer Science &amp; Engineering student at Daffodil International University.
-          I build clean, responsive, and modern web applications using React, Next.js, TypeScript, and Tailwind CSS.
+          Computer Science & Engineering student at Daffodil International University.
+          I build clean, responsive, and modern web applications using React, Next.js,
+          TypeScript, and Tailwind CSS.
         </p>
+
         <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-2">
           <a href="#projects"
-            class="px-6 py-3 rounded-lg bg-amber-400 text-slate-950 font-semibold hover:bg-amber-300 transition shadow-lg shadow-amber-400/20">
+            class="px-6 py-3 rounded-lg bg-amber-400 text-slate-950 font-semibold hover:bg-amber-300 transition">
             View Projects
           </a>
+
           <a href="#contact"
             class="px-6 py-3 rounded-lg border border-slate-700 text-slate-200 font-semibold hover:border-amber-400 hover:text-amber-400 transition">
             Contact Me
@@ -82,7 +90,6 @@
         </div>
       </div>
 
-      <!-- Profile Picture -->
       <div class="flex justify-center">
         <div
           class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full p-2 bg-gradient-to-tr from-amber-400 to-cyan-500 shadow-2xl">
@@ -90,266 +97,245 @@
             class="w-full h-full object-cover rounded-full border-4 border-slate-950" />
         </div>
       </div>
+
     </div>
   </section>
 
-  <!-- ==================== 3. ABOUT ME ==================== -->
+  <!-- ABOUT -->
   <section id="about" class="py-20 bg-slate-900/60 px-4 sm:px-6 lg:px-8 border-t border-slate-800/80">
     <div class="max-w-5xl mx-auto">
+
       <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold">About <span class="text-amber-400">Me</span></h2>
+        <h2 class="text-3xl sm:text-4xl font-bold">
+          About <span class="text-amber-400">Me</span>
+        </h2>
         <div class="w-16 h-1 bg-amber-400 mx-auto mt-3 rounded"></div>
       </div>
 
       <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-10 space-y-6 shadow-xl">
         <p class="text-slate-300 leading-relaxed text-base sm:text-lg">
-          I am <strong class="text-white">Piash Naha</strong>, currently studying <strong class="text-white">Computer
-            Science and Engineering (CSE, 67th Batch)</strong> at <strong class="text-white">Daffodil International
-            University</strong>.
+          I am <strong class="text-white">Piash Naha</strong>, currently studying
+          <strong class="text-white">Computer Science and Engineering (CSE, 67th Batch)</strong>
+          at <strong class="text-white">Daffodil International University</strong>.
         </p>
+
         <p class="text-slate-400 leading-relaxed">
-          <strong class="text-amber-400">Interests &amp; Learning Journey:</strong> Programming is my favorite hobby,
-          and I enjoy exploring new web technologies. Currently, I am sharpening my full-stack development skills with
-          HTML5, CSS3, Tailwind CSS, JavaScript, React, Next.js, and TypeScript.
+          <strong class="text-amber-400">Interests & Learning Journey:</strong>
+          Programming is my favorite hobby, and I enjoy exploring new web technologies.
+          Currently, I am sharpening my full-stack development skills with HTML5, CSS3,
+          Tailwind CSS, JavaScript, React, Next.js, and TypeScript.
         </p>
+
         <p class="text-slate-400 leading-relaxed">
-          <strong class="text-amber-400">Career Goal:</strong> My career goal is to become a skilled Web and Software
-          Developer who builds reliable, scalable, and user-focused digital solutions.
+          <strong class="text-amber-400">Career Goal:</strong>
+          My career goal is to become a skilled Web and Software Developer who builds
+          reliable, scalable, and user-focused digital solutions.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 4. SKILLS ==================== -->
+  <!-- SKILLS -->
   <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8">
     <div class="max-w-6xl mx-auto">
+
       <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold">My <span class="text-amber-400">Skills</span></h2>
+        <h2 class="text-3xl sm:text-4xl font-bold">
+          My <span class="text-amber-400">Skills</span>
+        </h2>
         <div class="w-16 h-1 bg-amber-400 mx-auto mt-3 rounded"></div>
         <p class="text-slate-400 mt-4">Technologies and tools I work with</p>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
-        <!-- Skill 1: HTML5 -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
+
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
           <div class="text-2xl sm:text-3xl font-bold text-orange-500 mb-2">HTML5</div>
           <p class="text-sm text-slate-400">Semantic Web Structure</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Frontend</span>
         </div>
 
-        <!-- Skill 2: CSS3 -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
           <div class="text-2xl sm:text-3xl font-bold text-blue-500 mb-2">CSS3</div>
-          <p class="text-sm text-slate-400">Flexbox, Grid &amp; Responsive</p>
+          <p class="text-sm text-slate-400">Flexbox, Grid & Responsive</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Frontend</span>
         </div>
 
-        <!-- Skill 3: Tailwind CSS -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
           <div class="text-2xl sm:text-3xl font-bold text-cyan-400 mb-2">Tailwind CSS</div>
           <p class="text-sm text-slate-400">Utility-First Styling</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Styling</span>
         </div>
 
-        <!-- Skill 4: JavaScript -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
           <div class="text-2xl sm:text-3xl font-bold text-yellow-400 mb-2">JavaScript</div>
-          <p class="text-sm text-slate-400">ES6+ &amp; DOM Manipulation</p>
+          <p class="text-sm text-slate-400">ES6+ & DOM Manipulation</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Language</span>
         </div>
 
-        <!-- Skill 5: React -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
           <div class="text-2xl sm:text-3xl font-bold text-sky-400 mb-2">React</div>
           <p class="text-sm text-slate-400">Component-Based UI</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Library</span>
         </div>
 
-        <!-- Skill 6: Next.js -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
           <div class="text-2xl sm:text-3xl font-bold text-white mb-2">Next.js</div>
           <p class="text-sm text-slate-400">Full-Stack React Framework</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Framework</span>
         </div>
 
-        <!-- Skill 7: TypeScript -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
           <div class="text-2xl sm:text-3xl font-bold text-blue-400 mb-2">TypeScript</div>
-          <p class="text-sm text-slate-400">Type-Safe JavaScript</p>
+          <p class="text-sm text-slate-400">Typed JavaScript</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Language</span>
         </div>
 
-        <!-- Skill 8: Git & GitHub -->
-        <div
-          class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center hover:border-amber-400 transition">
-          <div class="text-2xl sm:text-3xl font-bold text-emerald-400 mb-2">Git &amp; GitHub</div>
-          <p class="text-sm text-slate-400">Version Control &amp; Hosting</p>
+        <div class="skill-card bg-slate-900 border border-slate-800 rounded-xl p-6 text-center">
+          <div class="text-2xl sm:text-3xl font-bold text-orange-400 mb-2">Git & GitHub</div>
+          <p class="text-sm text-slate-400">Version Control</p>
           <span class="inline-block mt-3 text-xs px-2.5 py-1 rounded bg-slate-800 text-amber-400">Tools</span>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ==================== 5. PROJECTS ==================== -->
+  <!-- PROJECTS -->
   <section id="projects" class="py-20 bg-slate-900/60 px-4 sm:px-6 lg:px-8 border-t border-slate-800/80">
     <div class="max-w-6xl mx-auto">
+
       <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold">Featured <span class="text-amber-400">Projects</span></h2>
+        <h2 class="text-3xl sm:text-4xl font-bold">
+          Featured <span class="text-amber-400">Projects</span>
+        </h2>
         <div class="w-16 h-1 bg-amber-400 mx-auto mt-3 rounded"></div>
-        <p class="text-slate-400 mt-4">Some of my recent web development work</p>
+        <p class="text-slate-400 mt-4">Some of my recent work</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Project 1 -->
-        <article
-          class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-amber-400/60 transition shadow-lg">
-          <div>
-            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
-              alt="Personal Developer Portfolio" class="w-full h-48 object-cover" />
-            <div class="p-6">
-              <h3 class="text-xl font-bold text-white mb-2">Personal Portfolio Website</h3>
-              <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                A fully responsive personal portfolio showcasing my skills, academic background, projects, and contact
-                form across mobile and desktop screens.
-              </p>
-              <div class="flex flex-wrap gap-2 text-xs">
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">HTML5</span>
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">CSS3</span>
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">Tailwind CSS</span>
-              </div>
-            </div>
+
+        <article class="project-card bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <div class="h-40 bg-gradient-to-r from-amber-500 to-orange-600 flex items-center justify-center">
+            <span class="text-3xl font-bold text-slate-950">Project 01</span>
           </div>
-          <div class="px-6 pb-6 flex gap-3">
-            <a href="#home"
-              class="flex-1 text-center py-2 rounded-lg bg-amber-400 text-slate-950 font-semibold text-sm hover:bg-amber-300 transition">
-              Live Demo
-            </a>
-            <a href="https://github.com/piash242-15-661-bot" target="_blank"
-              class="flex-1 text-center py-2 rounded-lg border border-slate-700 text-slate-200 font-semibold text-sm hover:border-amber-400 transition">
-              Source Code
-            </a>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white">Personal Portfolio</h3>
+            <p class="text-slate-400 text-sm mt-2">
+              A responsive personal portfolio website built with HTML, CSS and Tailwind CSS.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">HTML</span>
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">CSS</span>
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">Tailwind</span>
+            </div>
+            <div class="flex gap-4 mt-6">
+              <a href="https://piash242-15-661-bot.github.io/mern-m4-personal-portfolio/" target="_blank"
+                rel="noopener noreferrer" class="text-amber-400 font-semibold hover:underline">Live Demo</a>
+              <a href="https://github.com/piash242-15-661-bot/mern-m4-personal-portfolio" target="_blank"
+                rel="noopener noreferrer" class="text-slate-300 font-semibold hover:underline">Source Code</a>
+            </div>
           </div>
         </article>
 
-        <!-- Project 2 -->
-        <article
-          class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-amber-400/60 transition shadow-lg">
-          <div>
-            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
-              alt="Student Task & Study Tracker" class="w-full h-48 object-cover" />
-            <div class="p-6">
-              <h3 class="text-xl font-bold text-white mb-2">Student Study &amp; Task Tracker</h3>
-              <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                A clean productivity web interface designed for university students to organize daily assignments,
-                deadlines, and course priorities.
-              </p>
-              <div class="flex flex-wrap gap-2 text-xs">
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">React</span>
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">TypeScript</span>
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">Tailwind CSS</span>
-              </div>
-            </div>
+        <article class="project-card bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <div class="h-40 bg-gradient-to-r from-cyan-500 to-blue-600 flex items-center justify-center">
+            <span class="text-3xl font-bold text-slate-950">Project 02</span>
           </div>
-          <div class="px-6 pb-6 flex gap-3">
-            <a href="https://github.com/piash242-15-661-bot" target="_blank"
-              class="flex-1 text-center py-2 rounded-lg bg-amber-400 text-slate-950 font-semibold text-sm hover:bg-amber-300 transition">
-              Live Demo
-            </a>
-            <a href="https://github.com/piash242-15-661-bot" target="_blank"
-              class="flex-1 text-center py-2 rounded-lg border border-slate-700 text-slate-200 font-semibold text-sm hover:border-amber-400 transition">
-              Source Code
-            </a>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white">Web Development Project</h3>
+            <p class="text-slate-400 text-sm mt-2">
+              A web development project demonstrating responsive layout and frontend skills.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">HTML</span>
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">CSS</span>
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">JavaScript</span>
+            </div>
+            <div class="flex gap-4 mt-6">
+              <a href="https://github.com/piash242-15-661-bot" target="_blank" rel="noopener noreferrer"
+                class="text-amber-400 font-semibold hover:underline">GitHub</a>
+            </div>
           </div>
         </article>
 
-        <!-- Project 3 -->
-        <article
-          class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-amber-400/60 transition shadow-lg">
-          <div>
-            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
-              alt="Modern E-Commerce Storefront" class="w-full h-48 object-cover" />
-            <div class="p-6">
-              <h3 class="text-xl font-bold text-white mb-2">Modern Tech Store UI</h3>
-              <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                A responsive e-commerce landing page featuring product showcase cards, category filtering, and
-                mobile-first navigation.
-              </p>
-              <div class="flex flex-wrap gap-2 text-xs">
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">Next.js</span>
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">JavaScript</span>
-                <span class="px-2.5 py-1 bg-slate-800 text-amber-400 rounded">Tailwind CSS</span>
-              </div>
+        <article class="project-card bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <div class="h-40 bg-gradient-to-r from-purple-500 to-pink-600 flex items-center justify-center">
+            <span class="text-3xl font-bold text-white">Project 03</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white">Programming Project</h3>
+            <p class="text-slate-400 text-sm mt-2">
+              A programming project focused on problem solving and logical thinking.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">C++</span>
+              <span class="text-xs bg-slate-800 text-amber-400 px-2 py-1 rounded">DSA</span>
+            </div>
+            <div class="flex gap-4 mt-6">
+              <a href="https://github.com/piash242-15-661-bot" target="_blank" rel="noopener noreferrer"
+                class="text-amber-400 font-semibold hover:underline">GitHub</a>
             </div>
           </div>
-          <div class="px-6 pb-6 flex gap-3">
-            <a href="https://github.com/piash242-15-661-bot" target="_blank"
-              class="flex-1 text-center py-2 rounded-lg bg-amber-400 text-slate-950 font-semibold text-sm hover:bg-amber-300 transition">
-              Live Demo
-            </a>
-            <a href="https://github.com/piash242-15-661-bot" target="_blank"
-              class="flex-1 text-center py-2 rounded-lg border border-slate-700 text-slate-200 font-semibold text-sm hover:border-amber-400 transition">
-              Source Code
-            </a>
-          </div>
         </article>
+
       </div>
     </div>
   </section>
 
-  <!-- ==================== 6. EDUCATION ==================== -->
+  <!-- EDUCATION -->
   <section id="education" class="py-20 px-4 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto">
+
       <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold">My <span class="text-amber-400">Education</span></h2>
+        <h2 class="text-3xl sm:text-4xl font-bold">
+          My <span class="text-amber-400">Education</span>
+        </h2>
         <div class="w-16 h-1 bg-amber-400 mx-auto mt-3 rounded"></div>
       </div>
 
-      <div class="space-y-6 border-l-2 border-amber-400 pl-6 ml-3">
-        <!-- Item 1 -->
-        <div class="relative bg-slate-900 border border-slate-800 rounded-xl p-6">
-          <span class="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-amber-400 border-4 border-slate-950"></span>
-          <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">2024 - 2028</span>
-          <h3 class="text-xl font-bold text-white mt-1">B.Sc. in Computer Science &amp; Engineering (CSE)</h3>
-          <p class="text-slate-300 text-sm mt-1">Daffodil International University (67th Batch)</p>
+      <div class="relative border-l-2 border-amber-400/50 ml-4 space-y-10">
+
+        <div class="relative bg-slate-900 border border-slate-800 rounded-xl p-6 ml-8">
+          <span class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-amber-400 border-4 border-slate-950"></span>
+          <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">2024 - Present</span>
+          <h3 class="text-xl font-bold text-white mt-1">B.Sc. in Computer Science & Engineering</h3>
+          <p class="text-slate-300 text-sm mt-1">Daffodil International University</p>
           <p class="text-slate-400 text-sm mt-2">
-            Studying core computer science subjects including programming, data structures, algorithms, databases, and
-            software engineering.
+            Studying core computer science subjects including programming, data structures,
+            algorithms, databases, and software engineering.
           </p>
         </div>
 
-        <!-- Item 2 -->
-        <div class="relative bg-slate-900 border border-slate-800 rounded-xl p-6">
-          <span class="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-amber-400 border-4 border-slate-950"></span>
+        <div class="relative bg-slate-900 border border-slate-800 rounded-xl p-6 ml-8">
+          <span class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-amber-400 border-4 border-slate-950"></span>
           <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">2026 - Present</span>
           <h3 class="text-xl font-bold text-white mt-1">Full Stack Web Development (MERN)</h3>
           <p class="text-slate-300 text-sm mt-1">Ostad — Batch MERN 19</p>
           <p class="text-slate-400 text-sm mt-2">
-            Building responsive web interfaces and full-stack applications with HTML5, CSS3, Tailwind CSS, JavaScript,
-            React, Node.js, Express, and MongoDB.
+            Building responsive web interfaces and full-stack applications with HTML5, CSS3,
+            Tailwind CSS, JavaScript, React, Node.js, Express, and MongoDB.
           </p>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ==================== 7. CONTACT ==================== -->
+  <!-- CONTACT -->
   <section id="contact" class="py-20 bg-slate-900/60 px-4 sm:px-6 lg:px-8 border-t border-slate-800/80">
     <div class="max-w-5xl mx-auto">
+
       <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold">Contact <span class="text-amber-400">Me</span></h2>
+        <h2 class="text-3xl sm:text-4xl font-bold">
+          Contact <span class="text-amber-400">Me</span>
+        </h2>
         <div class="w-16 h-1 bg-amber-400 mx-auto mt-3 rounded"></div>
         <p class="text-slate-400 mt-4">Have a project or question? Feel free to reach out.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-        <!-- Contact Info -->
+
         <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
           <h3 class="text-2xl font-bold text-white">Get In Touch</h3>
           <p class="text-slate-400 text-sm leading-relaxed">
@@ -363,10 +349,12 @@
                 piash242-15-661@diu.edu.bd
               </a>
             </div>
+
             <div>
               <span class="block text-slate-400">Location</span>
               <span class="text-slate-200 font-medium">Ashulia, Savar, Dhaka, Bangladesh</span>
             </div>
+
             <div class="pt-2">
               <span class="block text-slate-400 mb-2">Social Profiles</span>
               <div class="flex flex-wrap gap-4">
@@ -383,44 +371,50 @@
           </div>
         </div>
 
-        <!-- Contact Form -->
-        <form id="contact-form" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-5">
+        <!-- Real Email Contact Form -->
+        <form id="contact-form" action="https://formspree.io/f/xdezydrq" method="POST"
+          class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-5">
+
           <div>
             <label for="name" class="block text-sm font-medium text-slate-300 mb-1">Name</label>
-            <input type="text" id="name" required placeholder="Enter your name"
+            <input type="text" id="name" name="name" autocomplete="name" required placeholder="Enter your name"
               class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-slate-100 focus:outline-none focus:border-amber-400" />
           </div>
 
           <div>
             <label for="email" class="block text-sm font-medium text-slate-300 mb-1">Email</label>
-            <input type="email" id="email" required placeholder="Enter your email"
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="Enter your email"
               class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-slate-100 focus:outline-none focus:border-amber-400" />
           </div>
 
           <div>
             <label for="message" class="block text-sm font-medium text-slate-300 mb-1">Message</label>
-            <textarea id="message" rows="4" required placeholder="Write your message..."
+            <textarea id="message" name="message" rows="4" required placeholder="Write your message..."
               class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-slate-100 focus:outline-none focus:border-amber-400"></textarea>
           </div>
 
-          <button type="submit"
-            class="w-full py-3 rounded-lg bg-amber-400 text-slate-950 font-bold hover:bg-amber-300 transition">
+          <button id="send-button" type="submit"
+            class="w-full py-3 rounded-lg bg-amber-400 text-slate-950 font-bold hover:bg-amber-300 transition disabled:opacity-60">
             Send Message
           </button>
-          <p id="form-status" class="text-sm text-emerald-400 hidden text-center">
-            Thank you! Your message has been sent.
-          </p>
+
+          <a href="https://wa.me/8801877995491" target="_blank" rel="noopener noreferrer"
+            class="block w-full text-center py-3 rounded-lg border border-emerald-500 text-emerald-400 font-bold hover:bg-emerald-500 hover:text-white transition">
+            Message me on WhatsApp
+          </a>
+
+          <p id="form-status" role="status" aria-live="polite" class="text-sm hidden text-center"></p>
         </form>
+
       </div>
     </div>
   </section>
 
-  <!-- ==================== 8. FOOTER ==================== -->
+  <!-- FOOTER -->
   <footer class="bg-slate-950 border-t border-slate-800 py-8 px-4 sm:px-6 lg:px-8">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
-      <div class="font-bold text-white">
-        &lt;PiashNaha /&gt;
-      </div>
+
+      <div class="font-bold text-white">&lt;PiashNaha /&gt;</div>
 
       <div class="flex flex-wrap justify-center gap-6">
         <a href="#home" class="hover:text-amber-400 transition">Home</a>
@@ -436,8 +430,8 @@
     </div>
   </footer>
 
-  <!-- Mobile Navbar & Contact Form Script -->
   <script>
+    // Mobile menu
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
 
@@ -451,14 +445,104 @@
       });
     });
 
+    // Dark / Light Mode
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+
+    function setTheme(theme) {
+      document.body.classList.toggle('light-mode', theme === 'light');
+      themeIcon.textContent = theme === 'light' ? '🌙' : '☀️';
+      themeToggle.setAttribute(
+        'aria-label',
+        theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode'
+      );
+
+      try {
+        localStorage.setItem('piash-portfolio-theme', theme);
+      } catch (error) { }
+    }
+
+    let savedTheme = 'dark';
+
+    try {
+      savedTheme = localStorage.getItem('piash-portfolio-theme') || 'dark';
+    } catch (error) { }
+
+    setTheme(savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const newTheme = document.body.classList.contains('light-mode')
+        ? 'dark'
+        : 'light';
+
+      setTheme(newTheme);
+    });
+
+    // Formspree email submission
     const contactForm = document.getElementById('contact-form');
     const formStatus = document.getElementById('form-status');
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      formStatus.classList.remove('hidden');
-      contactForm.reset();
+    const sendButton = document.getElementById('send-button');
+
+    contactForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      formStatus.classList.remove('hidden', 'text-emerald-400', 'text-red-400');
+      formStatus.classList.add('text-slate-400');
+      formStatus.textContent = 'Sending your message...';
+
+      sendButton.disabled = true;
+      sendButton.textContent = 'Sending...';
+
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { Accept: 'application/json' }
+        });
+
+        if (!response.ok) {
+          throw new Error('Message could not be sent');
+        }
+
+        formStatus.classList.remove('text-slate-400');
+        formStatus.classList.add('text-emerald-400');
+        formStatus.textContent = 'Thank you! Your message has been sent successfully.';
+        contactForm.reset();
+
+      } catch (error) {
+        formStatus.classList.remove('text-slate-400');
+        formStatus.classList.add('text-red-400');
+        formStatus.textContent =
+          'Message could not be sent. Please try again or use WhatsApp.';
+      } finally {
+        sendButton.disabled = false;
+        sendButton.textContent = 'Send Message';
+      }
     });
+
+    // Scroll reveal animation
+    const revealItems = document.querySelectorAll(
+      'section > div, .skill-card, article, #contact-form, #contact .grid > div'
+    );
+
+    revealItems.forEach(item => item.classList.add('reveal'));
+
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealItems.forEach(item => revealObserver.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('is-visible'));
+    }
   </script>
+
 </body>
 
 </html>
