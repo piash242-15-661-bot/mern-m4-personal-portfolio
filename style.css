@@ -1,6 +1,12 @@
-/* Custom Styles & Smooth Enhancements */
+/* Custom Styles, Theme Switcher & Smooth Enhancements */
+
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 html,
@@ -9,10 +15,147 @@ body {
   overflow-x: hidden;
 }
 
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Skill Cards Animation */
+
 .skill-card {
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  transition: transform 0.25s ease, border-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .skill-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(245, 158, 11, 0.12);
+}
+
+/* Project Card Animation */
+
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(245, 158, 11, 0.12);
+}
+
+/* Scroll Reveal */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Profile Floating Animation */
+
+#home img {
+  animation: profile-float 5s ease-in-out infinite;
+}
+
+@keyframes profile-float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Dark / Light Mode */
+
+body.light-mode {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+body.light-mode .bg-slate-950 {
+  background-color: #f8fafc !important;
+}
+
+body.light-mode .bg-slate-900,
+body.light-mode .bg-slate-900\/60 {
+  background-color: #ffffff !important;
+}
+
+body.light-mode .bg-slate-800 {
+  background-color: #e2e8f0 !important;
+}
+
+body.light-mode .border-slate-800,
+body.light-mode .border-slate-800\/80,
+body.light-mode .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+body.light-mode .text-slate-100,
+body.light-mode .text-slate-200,
+body.light-mode .text-slate-300,
+body.light-mode .text-white {
+  color: #0f172a !important;
+}
+
+body.light-mode .text-slate-400 {
+  color: #475569 !important;
+}
+
+body.light-mode header {
+  background-color: rgba(248, 250, 252, 0.92) !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.light-mode input,
+body.light-mode textarea {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.light-mode input::placeholder,
+body.light-mode textarea::placeholder {
+  color: #64748b !important;
+}
+
+body.light-mode #mobile-menu {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.light-mode .border-amber-400 {
+  border-color: #d97706 !important;
+}
+
+body.light-mode footer {
+  background-color: #e2e8f0 !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Accessibility: Reduce Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
